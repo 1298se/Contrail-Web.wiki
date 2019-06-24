@@ -13,8 +13,8 @@ If you are developing a new component
 ## FireBase
 
 ## File name
-All **Component Files should be named with PascalCase**
-All **Non-Component Files should be named with camelCase**
+All **Component Files should be named with PascalCase**  
+All **Non-Component Files should be named with camelCase**  
 ## Folder name
 All folders **should be named with all lower case letters and hyphens to split words up**
 
