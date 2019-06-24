@@ -3,7 +3,7 @@
 ## UI
 ### Componets
 If you are developing a new component  
-1. create the folder "component-name" (lower case with hyphens)
+1. create the folder "component-name" in the components folder (lower case with hyphens)
 2. create the file ComponentName.tsx (PascalCase)
 3. create the componentName.test.tsx 
    **Note**: this is for testing (camelCase)  
