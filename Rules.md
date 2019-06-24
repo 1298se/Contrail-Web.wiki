@@ -3,12 +3,11 @@
 ## UI
 ### Componets
 If you are developing a new component  
-1. create the folder "component-name" in the components folder (lower case with hyphens)
-2. create the file ComponentName.tsx (PascalCase)
-3. create the componentName.test.tsx 
-   **Note**: this is for testing (camelCase)  
-4. create the componentName.types.ts 
-   **Note**: this is where you define the state types for Typescript (camelCase)
+1. Create the folder "component-name" in the "components" folder (lower case with hyphens)
+2. If your component includes more than one component, create "component-sub" folder under "component-name"
+3. Create the file ComponentName.tsx (PascalCase)
+4. Create the componentName.test.tsx  **Note**: this is for testing (camelCase)  
+5. Create the componentName.types.ts  **Note**: this is where you define the state types for Typescript (camelCase)
 
 ## FireBase
 
