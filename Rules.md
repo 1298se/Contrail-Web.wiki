@@ -8,6 +8,7 @@ If you are developing a new component
 3. Create the file ComponentName.tsx (PascalCase)
 4. Create the componentName.test.tsx  **Note**: this is for testing (camelCase)  
 5. Create the componentName.types.ts  **Note**: this is where you define the state types for Typescript (camelCase)
+**REFER TO auth AS AN EXAMPLE!**
 
 ## FireBase
 
