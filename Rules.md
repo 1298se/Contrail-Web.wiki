@@ -2,11 +2,11 @@
 
 ## UI
 ### Componets
-assume you make the component 'x'.  
-create the folder x  
-create the x.tsx  
-create the x.test.tsx
-create the x.type.ts
+1. assume you make the component 'x'.  
+1. create the folder x  
+1. create the x.tsx  
+1. create the x.test.tsx  
+1. create the x.type.ts
 
 
 ## FireBase
