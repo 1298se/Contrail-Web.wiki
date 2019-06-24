@@ -15,5 +15,5 @@
 
  pascal case
 ## Folder name
-lower case
+lower case(Hyphen for space)
 
