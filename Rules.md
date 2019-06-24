@@ -2,12 +2,11 @@
 
 ## UI
 ### Componets
-1. assume you make the component 'x'.  
-1. create the folder x  
-1. create the x.tsx  
-1. create the x.test.tsx  
-1. create the x.type.ts
-
+If you are developing a new component  
+1. create the folder "component-name" (lower case with hyphens)
+2. create the file ComponentName (PascalCase)
+3. create the ComponentName.test.tsx *Note*: this is for testing (PascalCase)  
+4. create the ComponentName.types.ts *Note*: this is where you define the state types for Typescript (PascalCase)
 
 ## FireBase
 
