@@ -16,6 +16,17 @@ If you are developing a new component
 4. Create the componentName.test.tsx  **Note**: this is for testing (camelCase)  
 5. Create the componentName.types.ts  **Note**: this is where you define the state types for Typescript (camelCase)
 **REFER TO auth AS AN EXAMPLE!**
+```
+import React, { Component } from "react";
+
+class Example extends Component<any, any> {
+  class methods
+  public render() {
+  }
+}
+
+**export default Example**
+```
 ## File name
 All **Component Files should be named with PascalCase**  
 All **Non-Component Files should be named with camelCase**  
