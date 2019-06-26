@@ -16,3 +16,8 @@ If the client does something with Firebase (e.g., upload a file), Firebase is ca
 ### Required extensions (Install these globally)
 * tslint
 * nodemon
+
+**Just run this**
+```sh
+npm i -g nodemon typescript tslint
+```
