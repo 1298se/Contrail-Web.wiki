@@ -32,4 +32,36 @@ All **Component Files should be named with PascalCase**
 All **Non-Component Files should be named with camelCase**  
 ## Folder name
 All folders **should be named with all lower case letters and hyphens to split words up**
+## Redux
+Put all reducers in the src/store/reducers folder with name being {functionality}Reducer.tsx, then import it into rootReducer.tsx.
+ex. authReducer. When you access state, you call state.authState.{property}
+```
 
+const rootReducer = combineReducers({
+  authState: authReducer,
+});
+```
+Put all actions in the src/store/actions folder with name being {functionality}Actions.tsx. Action types are detailed string literals that are meant to map to the reducer. Add this action type string literal to src/store/constants/index.ts file.
+To dispatch the actions from the component or get the state, import the following items.
+```
+import { connect } from "react-redux";
+import { Dispatch } from "redux";
+import * as actions from "../../../store/actions/{actionsFile}";
+```
+Then at the end outside you class. 
+```
+const mapStateToProps = (state: any): any => {
+    return {
+        authToken: state.authState.authToken,
+    };
+};
+
+const mapDispatchToProps = (dispatch: Dispatch<actions.AuthTypes>): any => {
+    return {
+        authUserLogin: (user: firebase.User, authToken: string) => dispatch(actions.authUserLogin(user, authToken)),
+        authUserLogout: () => dispatch(actions.authUserLogout()),
+    };
+};
+
+export default connect(mapStateToProps, mapDispatchToProps)(withStyles(styles)(LoginForm));
+```
